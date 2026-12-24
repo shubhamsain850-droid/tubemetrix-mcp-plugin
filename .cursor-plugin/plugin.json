@@ -1,0 +1,26 @@
+{
+  "name": "tubemetrix",
+  "displayName": "TubeMetrix",
+  "version": "1.0.0",
+  "description": "Download YouTube comments and live chat, plus transcripts, channel updates and stream earnings audits, via MCP. Also available as REST API and n8n node. Points-based pay-as-you-go pricing from ₹49, charged only for data returned. A tool by RedFire Corporation.",
+  "author": {
+    "name": "RedFire Corporation",
+    "email": "support@tubemetrix.net",
+    "url": "https://redfire-corporation.pages.dev/"
+  },
+  "homepage": "https://tubemetrix.net/mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["youtube", "comments", "live-chat", "mcp", "transcript"],
+  "mcpServers": "./mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "TUBEMETRIX_API_KEY": {
+        "type": "string",
+        "description": "TubeMetrix API key from https://tubemetrix.net/api (10,000-points minimum balance to create)"
+      }
+    },
+    "required": ["TUBEMETRIX_API_KEY"]
+  }
+}
