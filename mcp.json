@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "tubemetrix": {
+      "url": "https://tubemetrix.net/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${TUBEMETRIX_API_KEY}"
+      }
+    }
+  }
+}
